@@ -1,0 +1,253 @@
+/* ========= GERAL ========= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #fff7fc; /* rosa super suave */
+    color: #4a244a;
+    overflow-x: hidden;
+}
+
+/* ========= HEADER ========= */
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 225, 240, 0.55);
+    backdrop-filter: blur(14px);
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 180, 210, 0.55);
+    transition: 0.3s ease-in-out;
+}
+
+/* leve sombra ao rolar */
+.header.scrolled {
+    background: rgba(255, 200, 225, 0.75);
+    border-bottom-color: rgba(255, 150, 190, 0.6);
+    padding: 12px 60px;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Coração elegante e animado */
+.heart {
+    font-size: 38px;
+    color: #e91e63;
+    animation: pulse 1.7s infinite ease-in-out;
+    filter: drop-shadow(0 0 5px #ffc6dc);
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.25); }
+}
+
+.logo-text {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #d81b60;
+    letter-spacing: 1px;
+}
+
+.animated-logo {
+    animation: float 3.2s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+}
+
+/* NAV */
+nav a {
+    margin-left: 28px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #7a3d63;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #e91e63;
+    transform: translateY(-2px);
+}
+
+.active {
+    color: #d81b60;
+    font-weight: 600;
+}
+
+/* ========= HERO ========= */
+
+.hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlwWAE6CsH5dNyuxXghciVQyYYAnd5KA2dOw&s");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    position: relative;
+}
+
+/* Filtro mais elegante e profundo */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(255, 95, 160, 0.5),
+        rgba(255, 160, 200, 0.4)
+    );
+    backdrop-filter: blur(4px);
+    z-index: 0;
+}
+
+/* Conteúdo */
+.hero-content {
+    text-align: center;
+    max-width: 900px;
+    z-index: 10;
+    animation: fadeIn 2s ease forwards;
+}
+
+/* ========= TITULOS MAIS VISÍVEIS ========= */
+
+.hero-content h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 84px;
+    color: #b31257; /* ★ rosa escuro elegante ★ */
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    letter-spacing: 2px;
+    animation: slideDown 1.3s ease forwards;
+}
+
+.hero-content h2 {
+    font-size: 30px;
+    margin-top: 12px;
+    color: #c63b6f; /* rosa escuro médio */
+    font-weight: 300;
+}
+
+/* Texto */
+.hero-content p {
+    margin-top: 25px;
+    font-size: 24px;
+    color: #5a2948; /* vinho suave – contraste perfeito */
+    line-height: 1.7;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Botões */
+.buttons {
+    margin-top: 45px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 15px 45px;
+    border-radius: 40px;
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+/* Botão rosa elegante */
+.btn.primary {
+    background: #e91e63;
+    color: white;
+    box-shadow: 0 6px 18px rgba(233, 30, 99, 0.45);
+}
+
+.btn.primary:hover {
+    background: #d61a5d;
+    transform: translateY(-3px);
+}
+
+/* Botão transparente */
+.btn.outline {
+    border: 3px solid #fff;
+    color: white;
+    background: transparent;
+}
+
+.btn.outline:hover {
+    background: rgba(255, 255, 255, 0.18);
+    transform: translateY(-3px);
+}
+
+/* ========= ANIMAÇÕES ========= */
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 1.3s ease forwards;
+}
+
+.slide-up {
+    animation: slideUp 1.3s ease forwards;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========= RESPONSIVO ========= */
+
+@media (max-width: 900px) {
+    .hero-content h1 {
+        font-size: 60px;
+        color: #a40f4e; /* versão mais forte no mobile */
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        display: none;
+    }
+    .hero-content h1 {
+        font-size: 45px;
+    }
+    .hero-content p {
+        font-size: 18px;
+    }
+    .buttons {
+        flex-direction: column;
+    }
+}

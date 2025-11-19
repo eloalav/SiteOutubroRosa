@@ -1,0 +1,193 @@
+/* ========= GERAL ========= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #fff7fc;
+    color: #4a244a;
+    overflow-x: hidden;
+}
+
+/* ========= HEADER ========= */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 225, 240, 0.55);
+    backdrop-filter: blur(14px);
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 180, 210, 0.55);
+    transition: 0.3s ease-in-out;
+}
+
+.header.scrolled {
+    background: rgba(255, 200, 225, 0.75);
+    border-bottom-color: rgba(255, 150, 190, 0.6);
+    padding: 12px 60px;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.heart {
+    font-size: 38px;
+    color: #e91e63;
+    animation: pulse 1.7s infinite ease-in-out;
+    filter: drop-shadow(0 0 5px #ffc6dc);
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.25); }
+}
+
+.logo-text {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #d81b60;
+    letter-spacing: 1px;
+}
+
+.animated-logo {
+    animation: float 3.2s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+}
+
+/* NAV */
+nav a {
+    margin-left: 28px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #7a3d63;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #e91e63;
+    transform: translateY(-2px);
+}
+
+.active {
+    color: #d81b60;
+    font-weight: 600;
+}
+
+/* ========= SESSÃO PRINCIPAL ========= */
+
+.section {
+    width: 100%;
+    padding: 140px 50px 70px;
+    background: linear-gradient(
+        rgba(255, 185, 215, 0.2),
+        rgba(255, 235, 245, 0.6)
+    );
+    min-height: 100vh;
+}
+
+/* Título */
+.section h1 {
+    text-align: center;
+    font-family: "Playfair Display", serif;
+    font-size: 62px;
+    color: #c2185b;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+    margin-bottom: 25px;
+    animation: slideDown 1.3s ease;
+}
+
+/* Texto principal */
+.section p {
+    text-align: center;
+    font-size: 22px;
+    max-width: 850px;
+    margin: 0 auto;
+    line-height: 1.7;
+    color: #5a2a50;
+    animation: fadeIn 1.8s ease;
+}
+
+/* ========= CARDS ========= */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 40px;
+    margin-top: 60px;
+}
+
+.card {
+    background: #ffffffcc;
+    backdrop-filter: blur(6px);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 8px 22px rgba(233, 30, 99, 0.20);
+    text-align: center;
+    transition: 0.3s ease;
+    animation: fadeIn 1.5s ease forwards;
+    opacity: 0;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(233, 30, 99, 0.35);
+}
+
+.card h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    color: #d81b60;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 18px;
+    color: #6a2a55;
+}
+
+/* ========= ANIMAÇÕES ========= */
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ========= RESPONSIVO ========= */
+
+@media (max-width: 700px) {
+    .section h1 {
+        font-size: 48px;
+    }
+
+    .section p {
+        font-size: 18px;
+    }
+}
+

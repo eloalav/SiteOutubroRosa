@@ -1,0 +1,147 @@
+/* ========================================= */
+/*   HERO DA PREVENÇÃO — IGUAL AO SAIBA MAIS */
+/* ========================================= */
+
+.prevention-hero {
+    width: 100%;
+    height: 55vh;
+    background: linear-gradient(to bottom, #ffb6d5, #ff9ac4, #ffd2e9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #b31257;
+    padding: 0 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+.prevention-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 70px;
+    font-weight: 700;
+    text-shadow: 0 4px 8px rgba(255,255,255,0.5);
+}
+
+.prevention-hero h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 26px;
+    font-weight: 300;
+    color: #b83a6f;
+    margin-top: 10px;
+}
+
+
+/* ========================================= */
+/*     CONTEÚDO INTERNO - ELEGANTE           */
+/* ========================================= */
+
+.prevention-container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.prevention-container h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 45px;
+    color: #b31257;
+    margin-bottom: 25px;
+}
+
+.prevention-container p {
+    font-size: 22px;
+    font-family: "Poppins", sans-serif;
+    color: #4a2b3d;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+
+/* ========= CARDS DE PREVENÇÃO ========== */
+
+.prevention-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.prevent-card {
+    background: #ffe6f1;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: .3s;
+}
+
+.prevent-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+.prevent-card h4 {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    color: #c63b6f;
+    margin-bottom: 15px;
+}
+
+.prevent-card p {
+    font-size: 18px;
+    color: #5a3a4c;
+    line-height: 1.6;
+}
+
+
+/* ========= RODAPÉ IGUAL AO SAIBA MAIS ========= */
+
+.page-footer {
+    text-align: center;
+    padding: 30px;
+    background: #ffe6f3;
+    color: #a63a63;
+    margin-top: 60px;
+    font-size: 16px;
+}
+
+
+/* =============================== */
+/*      ANIMAÇÃO DA LOGO           */
+/* =============================== */
+
+.animated-logo {
+    animation: pulse 1.8s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.12); }
+    100% { transform: scale(1); }
+}
+
+
+/* =============================== */
+/*   ANIMAÇÃO DAS LETRAS (fade)   */
+/* =============================== */
+
+.fade-up {
+    opacity: 0;
+    transform: translateY(25px);
+    animation: fadeUp .9s ease forwards;
+}
+
+.fade-up-delay {
+    opacity: 0;
+    transform: translateY(25px);
+    animation: fadeUp .9s ease forwards;
+    animation-delay: .25s;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
