@@ -5,41 +5,94 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Outubro Rosa</title>
     <link rel="stylesheet" href="style.css">
-
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <header class="header">
-        <div class="logo animated-logo">
-            <span class="heart">❤</span>
-            <span class="logo-text">Outubro Rosa</span>
+<header class="header">
+    <div class="logo animated-logo">
+        <span class="heart">❤</span>
+        <span class="logo-text" data-translate="logo">Outubro Rosa</span>
+    </div>
+
+    <nav>
+        <a href="index.html" class="active" data-translate="inicio">Início</a>
+        <a href="saiba-mais.html" data-translate="sobre">Sobre</a>
+        <a href="prevencao.html" data-translate="prevencao">Prevenção</a>
+        <a href="contato.html" data-translate="contato">Contato</a>
+    </nav>
+
+    <div class="language-switcher">
+        <button data-lang="pt">🇧🇷 PT</button>
+        <button data-lang="en">🇺🇸 EN</button>
+        <button data-lang="es">🇪🇸 ES</button>
+    </div>
+</header>
+
+<section class="hero fade-in">
+    <div class="hero-content slide-up">
+        <h1 data-translate="hero-title">Juntos Pela Vida</h1>
+        <h2 data-translate="hero-sub">Conscientização • Prevenção • Amor</h2>
+        <p data-translate="hero-text">O Outubro Rosa é um movimento mundial dedicado à prevenção e ao diagnóstico precoce do câncer de mama.</p>
+
+        <div class="buttons">
+            <a class="btn primary" href="saiba-mais.html" data-translate="btn-saiba">Saiba Mais</a>
+            <a class="btn outline" href="prevencao.html" data-translate="btn-prev">Como Prevenir</a>
         </div>
+    </div>
+</section>
 
-        <nav>
-            <a href="#" class="active">Início</a>
+<script>
+const translations = {
+    pt: {
+        "logo": "Outubro Rosa",
+        "inicio": "Início",
+        "sobre": "Sobre",
+        "prevencao": "Prevenção",
+        "contato": "Contato",
+        "hero-title": "Juntos Pela Vida",
+        "hero-sub": "Conscientização • Prevenção • Amor",
+        "hero-text": "O Outubro Rosa é um movimento mundial dedicado à prevenção e ao diagnóstico precoce do câncer de mama.",
+        "btn-saiba": "Saiba Mais",
+        "btn-prev": "Como Prevenir"
+    },
+    en: {
+        "logo": "Pink October",
+        "inicio": "Home",
+        "sobre": "About",
+        "prevencao": "Prevention",
+        "contato": "Contact",
+        "hero-title": "Together for Life",
+        "hero-sub": "Awareness • Prevention • Love",
+        "hero-text": "Pink October is a global movement dedicated to breast cancer awareness and early diagnosis.",
+        "btn-saiba": "Learn More",
+        "btn-prev": "How to Prevent"
+    },
+    es: {
+        "logo": "Octubre Rosa",
+        "inicio": "Inicio",
+        "sobre": "Sobre",
+        "prevencao": "Prevención",
+        "contato": "Contacto",
+        "hero-title": "Juntos por la Vida",
+        "hero-sub": "Conciencia • Prevención • Amor",
+        "hero-text": "El Octubre Rosa es un movimiento mundial dedicado a la prevención y el diagnóstico temprano del cáncer de mama.",
+        "btn-saiba": "Saber Más",
+        "btn-prev": "Cómo Prevenir"
+    }
+};
 
-            <a href="prevencao.html">Prevenção</a>
-            <a href="contato.html">Contato</a>
-        </nav>
-    </header>
+document.querySelectorAll(".language-switcher button").forEach(btn => {
+    btn.addEventListener("click", () => {
+        const lang = btn.dataset.lang;
 
-    <section class="hero fade-in">
-        <div class="hero-content slide-up">
-            <h1>Juntos Pela Vida</h1>
-            <h2>Conscientização • Prevenção • Amor</h2>
-
-            <p>
-                O Outubro Rosa é um movimento mundial dedicado à prevenção e ao diagnóstico precoce do câncer de mama.
-            </p>
-
-            <div class="buttons">
-                <a class="btn primary" href="saiba-mais.html">Saiba Mais</a>
-                <a class="btn outline" href="prevencao.html">Como Prevenir</a>
-            </div>
-        </div>
-    </section>
+        document.querySelectorAll("[data-translate]").forEach(el => {
+            const key = el.getAttribute("data-translate");
+            el.innerText = translations[lang][key];
+        });
+    });
+});
+</script>
 
 </body>
 </html>

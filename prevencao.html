@@ -3,14 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prevenção - Outubro Rosa</title>
+    <title data-translate="title">Prevenção - Outubro Rosa</title>
 
     <!-- CSS GERAL -->
     <link rel="stylesheet" href="style.css">
-
     <!-- CSS EXCLUSIVO DA PÁGINA -->
     <link rel="stylesheet" href="prevencao.css">
-
     <!-- Fontes -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet">
 </head>
@@ -20,50 +18,53 @@
     <header class="header">
         <div class="logo animated-logo">
             <span class="heart">❤</span>
-            <span class="logo-text">Outubro Rosa</span>
+            <span class="logo-text" data-translate="logo">Outubro Rosa</span>
         </div>
 
         <nav>
-            <a href="index.html">Início</a>
-            <a href="saiba-mais.html">Saiba Mais</a>
-            <a class="active" href="prevencao.html">Prevenção</a>
-            <a href="contato.html">Contato</a>
+            <a href="index.html" data-translate="inicio">Início</a>
+            <a href="saiba-mais.html" data-translate="saiba-mais">Saiba Mais</a>
+            <a class="active" href="prevencao.html" data-translate="prevencao">Prevenção</a>
+            <a href="contato.html" data-translate="contato">Contato</a>
         </nav>
+
+        <div class="language-switcher">
+            <button data-lang="pt">🇧🇷 PT</button>
+            <button data-lang="en">🇺🇸 EN</button>
+            <button data-lang="es">🇪🇸 ES</button>
+        </div>
     </header>
 
     <!-- HERO -->
-     <section class="prevention-hero">
-
+    <section class="prevention-hero">
         <div>
-            <h1 class="fade-up">Prevenção</h1>
-            <h2 class="fade-up-delay">Cuidados, exames e proteção que salvam vidas</h2>
+            <h1 class="fade-up" data-translate="hero-title">Prevenção</h1>
+            <h2 class="fade-up-delay" data-translate="hero-subtitle">Cuidados, exames e proteção que salvam vidas</h2>
         </div>
     </section>
 
     <!-- CONTEÚDO PRINCIPAL -->
     <section class="prevention-container">
-        
-        <h3 class="fade-up">A importância da prevenção</h3>
+        <h3 class="fade-up" data-translate="section-title">A importância da prevenção</h3>
 
-        <p class="fade-up-delay">
+        <p class="fade-up-delay" data-translate="section-text">
             O câncer de mama tem grandes chances de cura quando descoberto no início.  
             Por isso, a prevenção e o diagnóstico precoce são armas fundamentais para salvar vidas.  
             Pequenos hábitos e atenção ao próprio corpo fazem toda a diferença.
         </p>
 
         <div class="prevention-cards">
-
             <div class="prevent-card fade-up">
-                <h4>🌸 Autoexame</h4>
-                <p>
+                <h4 data-translate="card1-title">🌸 Autoexame</h4>
+                <p data-translate="card1-text">
                     Realize o autoexame mensalmente. Ele ajuda a conhecer o próprio corpo e
                     perceber alterações como nódulos, secreções ou mudanças na pele.
                 </p>
             </div>
 
             <div class="prevent-card fade-up-delay">
-                <h4>🌸 Mamografia</h4>
-                <p>
+                <h4 data-translate="card2-title">🌸 Mamografia</h4>
+                <p data-translate="card2-text">
                     É o exame mais eficaz para detectar o câncer de mama no início.
                     A recomendação geral é que mulheres acima dos 40 anos realizem
                     anualmente — mas consulte sempre um médico.
@@ -71,46 +72,145 @@
             </div>
 
             <div class="prevent-card fade-up">
-                <h4>🌸 Consultas regulares</h4>
-                <p>
+                <h4 data-translate="card3-title">🌸 Consultas regulares</h4>
+                <p data-translate="card3-text">
                     Visitas periódicas ao ginecologista ajudam na prevenção, detecção
                     precoce e orientação correta sobre cuidados e exames.
                 </p>
             </div>
 
             <div class="prevent-card fade-up-delay">
-                <h4>🌸 Estilo de vida saudável</h4>
-                <p>
+                <h4 data-translate="card4-title">🌸 Estilo de vida saudável</h4>
+                <p data-translate="card4-text">
                     Prática de exercícios, alimentação equilibrada, evitar álcool,
                     não fumar e manter um peso saudável reduzem significativamente os riscos.
                 </p>
             </div>
 
-            <!-- CARD EXTRA 1 -->
             <div class="prevent-card fade-up">
-                <h4>🌸 Amamentação</h4>
-                <p>
+                <h4 data-translate="card5-title">🌸 Amamentação</h4>
+                <p data-translate="card5-text">
                     A amamentação reduz o risco de câncer de mama, porque ajuda na regulação
                     hormonal e diminui a exposição a certos hormônios ao longo da vida.
                 </p>
             </div>
 
-            <!-- CARD EXTRA 2 -->
             <div class="prevent-card fade-up-delay">
-                <h4>🌸 Atenção ao histórico familiar</h4>
-                <p>
+                <h4 data-translate="card6-title">🌸 Atenção ao histórico familiar</h4>
+                <p data-translate="card6-text">
                     Mulheres com parentes de primeiro grau que tiveram câncer de mama
                     devem redobrar a prevenção e realizar exames com maior frequência.
                 </p>
             </div>
-
         </div>
+
+        <!-- BOTÃO DO WHATSAPP -->
+        <div class="whatsapp-contact fade-up-delay" style="text-align:center; margin-top:40px;">
+            <a href="https://wa.me/5519996628540?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20prevenção%20do%20câncer%20de%20mama." 
+               target="_blank" 
+               class="whatsapp-button">
+                📱 Fale com a gente no WhatsApp
+            </a>
+        </div>
+
     </section>
 
     <!-- FOOTER -->
-    <footer class="page-footer">
+    <footer class="page-footer" data-translate="footer">
         © 2025 Outubro Rosa — Pela vida, pela saúde, pelo amor.
     </footer>
+
+    <!-- SCRIPT DE TRADUÇÃO -->
+    <script>
+        const translations = {
+            pt: {
+                "title": "Prevenção - Outubro Rosa",
+                "logo": "Outubro Rosa",
+                "inicio": "Início",
+                "saiba-mais": "Saiba Mais",
+                "prevencao": "Prevenção",
+                "contato": "Contato",
+                "hero-title": "Prevenção",
+                "hero-subtitle": "Cuidados, exames e proteção que salvam vidas",
+                "section-title": "A importância da prevenção",
+                "section-text": "O câncer de mama tem grandes chances de cura quando descoberto no início.  Por isso, a prevenção e o diagnóstico precoce são armas fundamentais para salvar vidas.  Pequenos hábitos e atenção ao próprio corpo fazem toda a diferença.",
+                "card1-title": "🌸 Autoexame",
+                "card1-text": "Realize o autoexame mensalmente. Ele ajuda a conhecer o próprio corpo e perceber alterações como nódulos, secreções ou mudanças na pele.",
+                "card2-title": "🌸 Mamografia",
+                "card2-text": "É o exame mais eficaz para detectar o câncer de mama no início. A recomendação geral é que mulheres acima dos 40 anos realizem anualmente — mas consulte sempre um médico.",
+                "card3-title": "🌸 Consultas regulares",
+                "card3-text": "Visitas periódicas ao ginecologista ajudam na prevenção, detecção precoce e orientação correta sobre cuidados e exames.",
+                "card4-title": "🌸 Estilo de vida saudável",
+                "card4-text": "Prática de exercícios, alimentação equilibrada, evitar álcool, não fumar e manter um peso saudável reduzem significativamente os riscos.",
+                "card5-title": "🌸 Amamentação",
+                "card5-text": "A amamentação reduz o risco de câncer de mama, porque ajuda na regulação hormonal e diminui a exposição a certos hormônios ao longo da vida.",
+                "card6-title": "🌸 Atenção ao histórico familiar",
+                "card6-text": "Mulheres com parentes de primeiro grau que tiveram câncer de mama devem redobrar a prevenção e realizar exames com maior frequência.",
+                "footer": "© 2025 Outubro Rosa — Pela vida, pela saúde, pelo amor."
+            },
+            en: {
+                "title": "Prevention - Pink October",
+                "logo": "Pink October",
+                "inicio": "Home",
+                "saiba-mais": "Learn More",
+                "prevencao": "Prevention",
+                "contato": "Contact",
+                "hero-title": "Prevention",
+                "hero-subtitle": "Care, exams and protection that save lives",
+                "section-title": "The importance of prevention",
+                "section-text": "Breast cancer has high chances of cure when detected early. Therefore, prevention and early diagnosis are fundamental weapons to save lives. Small habits and attention to your own body make all the difference.",
+                "card1-title": "🌸 Self-exam",
+                "card1-text": "Perform the self-exam monthly. It helps to know your own body and notice changes such as lumps, discharge, or skin changes.",
+                "card2-title": "🌸 Mammography",
+                "card2-text": "It is the most effective exam to detect breast cancer early. The general recommendation is that women over 40 undergo it annually — but always consult a doctor.",
+                "card3-title": "🌸 Regular check-ups",
+                "card3-text": "Periodic visits to the gynecologist help in prevention, early detection, and proper guidance on care and exams.",
+                "card4-title": "🌸 Healthy lifestyle",
+                "card4-text": "Exercise, balanced diet, avoiding alcohol, not smoking, and maintaining a healthy weight significantly reduce risks.",
+                "card5-title": "🌸 Breastfeeding",
+                "card5-text": "Breastfeeding reduces the risk of breast cancer because it helps regulate hormones and decreases exposure to certain hormones throughout life.",
+                "card6-title": "🌸 Attention to family history",
+                "card6-text": "Women with first-degree relatives who had breast cancer should redouble prevention and undergo exams more frequently.",
+                "footer": "© 2025 Pink October — For life, for health, for love."
+            },
+            es: {
+                "title": "Prevención - Octubre Rosa",
+                "logo": "Octubre Rosa",
+                "inicio": "Inicio",
+                "saiba-mais": "Saber Más",
+                "prevencao": "Prevención",
+                "contato": "Contacto",
+                "hero-title": "Prevención",
+                "hero-subtitle": "Cuidados, exámenes y protección que salvan vidas",
+                "section-title": "La importancia de la prevención",
+                "section-text": "El cáncer de mama tiene altas probabilidades de cura cuando se detecta a tiempo. Por eso, la prevención y el diagnóstico precoz son armas fundamentales para salvar vidas. Pequeños hábitos y atención al propio cuerpo marcan la diferencia.",
+                "card1-title": "🌸 Autoexploración",
+                "card1-text": "Realice la autoexploración mensualmente. Ayuda a conocer su propio cuerpo y detectar cambios como bultos, secreciones o cambios en la piel.",
+                "card2-title": "🌸 Mamografía",
+                "card2-text": "Es el examen más eficaz para detectar el cáncer de mama al inicio. La recomendación general es que mujeres mayores de 40 años lo realicen anualmente — pero consulte siempre a un médico.",
+                "card3-title": "🌸 Consultas regulares",
+                "card3-text": "Las visitas periódicas al ginecólogo ayudan en la prevención, detección temprana y orientación correcta sobre cuidados y exámenes.",
+                "card4-title": "🌸 Estilo de vida saludable",
+                "card4-text": "La práctica de ejercicios, alimentación equilibrada, evitar el alcohol, no fumar y mantener un peso saludable reducen significativamente los riesgos.",
+                "card5-title": "🌸 Lactancia materna",
+                "card5-text": "La lactancia reduce el riesgo de cáncer de mama porque ayuda a regular las hormonas y disminuye la exposición a ciertas hormonas a lo largo de la vida.",
+                "card6-title": "🌸 Atención al historial familiar",
+                "card6-text": "Las mujeres con familiares de primer grado que han tenido cáncer de mama deben redoblar la prevención y realizar exámenes con mayor frecuencia.",
+                "footer": "© 2025 Octubre Rosa — Por la vida, por la salud, por el amor."
+            }
+        };
+
+        document.querySelectorAll(".language-switcher button").forEach(btn => {
+            btn.addEventListener("click", () => {
+                const lang = btn.dataset.lang;
+                document.querySelectorAll("[data-translate]").forEach(el => {
+                    const key = el.getAttribute("data-translate");
+                    el.innerText = translations[lang][key];
+                });
+                document.title = translations[lang]["title"];
+            });
+        });
+    </script>
 
 </body>
 </html>

@@ -251,3 +251,26 @@ nav a:hover {
         flex-direction: column;
     }
 }
+
+/* ===== BOTÕES DE IDIOMA ===== */
+.language-switcher {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.language-switcher button {
+    background: #ff9ac4;
+    border: none;
+    padding: 8px 15px;
+    margin: 0 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.language-switcher button:hover {
+    background: #ff7aad;
+    transform: scale(1.05);
+}

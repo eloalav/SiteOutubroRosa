@@ -3,11 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contato - Outubro Rosa</title>
+    <title data-translate="title-contato">Contato - Outubro Rosa</title>
 
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="contato.css">
-
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -16,73 +15,225 @@
     <header class="header">
         <div class="logo animated-logo">
             <span class="heart">❤</span>
-            <span class="logo-text">Outubro Rosa</span>
+            <span class="logo-text" data-translate="logo">Outubro Rosa</span>
         </div>
 
         <nav>
-            <a href="index.html">Início</a>
-            <a href="saiba-mais.html">Saiba Mais</a>
-            <a href="prevencao.html">Prevenção</a>
-            <a class="active" href="contato.html">Contato</a>
+            <a data-translate="inicio" href="index.html">Início</a>
+            <a data-translate="saiba" href="saiba-mais.html">Saiba Mais</a>
+            <a data-translate="prevencao" href="prevencao.html">Prevenção</a>
+            <a class="active" data-translate="contato" href="contato.html">Contato</a>
         </nav>
+
+        <div class="language-switcher">
+            <button data-lang="pt">🇧🇷 PT</button>
+            <button data-lang="en">🇺🇸 EN</button>
+            <button data-lang="es">🇪🇸 ES</button>
+        </div>
     </header>
 
     <!-- HERO -->
     <section class="contact-hero">
-        <h1 class="fade-up">Centros de Atendimento</h1>
-        <h2 class="fade-up-delay">Locais que realizam exames de mamografia</h2>
+        <h1 class="fade-up" data-translate="contato-hero">Centros de Atendimento</h1>
+        <h2 class="fade-up-delay" data-translate="contato-sub">Locais que realizam exames de mamografia</h2>
     </section>
 
     <!-- LISTA DE LOCAIS -->
     <section class="contact-container">
 
-        <h3 class="fade-up">Onde realizar a mamografia?</h3>
-        <p class="fade-up-delay">Confira uma lista de unidades de saúde, centros especializados e clínicas particulares que realizam o exame.</p>
+        <h3 class="fade-up" data-translate="onde-realizar">Onde realizar a mamografia?</h3>
+        <p class="fade-up-delay" data-translate="onde-texto">
+            Confira uma lista de unidades de saúde, centros especializados e clínicas particulares que realizam o exame.
+        </p>
 
         <div class="contact-cards">
 
             <div class="contact-card fade-up">
-                <h4>🏥 Hospital do Câncer de Barretos</h4>
-                <p><strong>Endereço:</strong> R. Antenor Duarte Vilela, 1331 – Barretos, SP</p>
-                <p><strong>Telefone:</strong> (17) 3321-6600</p>
+                <h4 data-translate="barretos-title">🏥 Hospital do Câncer de Barretos</h4>
+                <p><strong data-translate="endereco">Endereço:</strong> R. Antenor Duarte Vilela, 1331 – Barretos, SP</p>
+                <p><strong data-translate="telefone">Telefone:</strong> (17) 3321-6600</p>
             </div>
 
             <div class="contact-card fade-up-delay">
-                <h4>🏥 Hospital de Amor</h4>
-                <p><strong>Endereço:</strong> Av. Antenor Duarte Vilela – Barretos, SP</p>
-                <p><strong>Telefone:</strong> 0800 979 6049</p>
+                <h4 data-translate="amor-title">🏥 Hospital de Amor</h4>
+                <p><strong data-translate="endereco">Endereço:</strong> Av. Antenor Duarte Vilela – Barretos, SP</p>
+                <p><strong data-translate="telefone">Telefone:</strong> 0800 979 6049</p>
             </div>
 
             <div class="contact-card fade-up">
-                <h4>🏥 SUS – Unidade Básica de Saúde</h4>
-                <p>Procure a UBS mais próxima. Muitas realizam o encaminhamento para a mamografia gratuita.</p>
+                <h4 data-translate="ubs-title">🏥 SUS – Unidade Básica de Saúde</h4>
+                <p data-translate="ubs-text">
+                    Procure a UBS mais próxima. Muitas realizam o encaminhamento para a mamografia gratuita.
+                </p>
             </div>
 
             <div class="contact-card fade-up-delay">
-                <h4>🏥 AME – Ambulatório Médico de Especialidades</h4>
-                <p><strong>Informação:</strong> Atende pelo SUS com agendamento via UBS.</p>
+                <h4 data-translate="ame-title">🏥 AME – Ambulatório Médico de Especialidades</h4>
+                <p data-translate="ame-text">
+                    Atende pelo SUS com agendamento via UBS.
+                </p>
             </div>
 
-            <!-- Clínica 1 -->
             <div class="contact-card fade-up">
-                <h4>🌸 Clínica Mulher & Vida</h4>
-                <p><strong>Endereço:</strong> R. das Rosas, 210 – São Paulo, SP</p>
-                <p><strong>Telefone:</strong> (11) 2456-8821</p>
+                <h4 data-translate="clinica1-title">🌸 Clínica Mulher & Vida</h4>
+                <p><strong data-translate="endereco">Endereço:</strong> R. das Rosas, 210 – São Paulo, SP</p>
+                <p><strong data-translate="telefone">Telefone:</strong> (11) 2456-8821</p>
             </div>
 
-            <!-- Clínica 2 -->
             <div class="contact-card fade-up-delay">
-                <h4>🌸 Centro Diagnóstico Rosa</h4>
-                <p><strong>Endereço:</strong> Av. Paulista, 1444 – São Paulo, SP</p>
-                <p><strong>Telefone:</strong> (11) 3550-2231</p>
+                <h4 data-translate="clinica2-title">🌸 Centro Diagnóstico Rosa</h4>
+                <p><strong data-translate="endereco">Endereço:</strong> Av. Paulista, 1444 – São Paulo, SP</p>
+                <p><strong data-translate="telefone">Telefone:</strong> (11) 3550-2231</p>
             </div>
+        </div>
 
-    
+        <!-- FORMULÁRIO DE CONTATO -->
+        <h3 class="fade-up" data-translate="contato-form">Entre em Contato</h3>
+        <p class="fade-up-delay" data-translate="contato-texto">
+            Conte um pouco sobre a sua situação e entraremos em contato.
+        </p>
+
+        <form class="contact-form">
+            <div class="form-group">
+                <input type="text" name="nome" placeholder="Nome" data-translate-placeholder="placeholder-nome" required>
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" placeholder="E-mail" data-translate-placeholder="placeholder-email" required>
+            </div>
+            <div class="form-group">
+                <input type="tel" name="celular" placeholder="Número de celular" data-translate-placeholder="placeholder-celular" required>
+            </div>
+            <div class="form-group">
+                <textarea name="mensagem" placeholder="Escreva sua mensagem..." data-translate-placeholder="placeholder-mensagem" rows="6" required></textarea>
+            </div>
+            <button type="submit" data-translate="btn-enviar">Enviar</button>
+        </form>
+
+        <p class="whatsapp-info fade-up-delay" data-translate="whatsapp-text">
+            📱 Número do WhatsApp: <a href="https://wa.me/5519996628540" target="_blank">+55 19 99662-8540</a>
+        </p>
+
     </section>
 
-    <footer class="page-footer">
+    <!-- FOOTER -->
+    <footer class="page-footer" data-translate="footer">
         © 2025 Outubro Rosa — Pela vida, pela saúde, pelo amor.
     </footer>
+
+    <!-- SCRIPT DE TRADUÇÃO -->
+    <script>
+        const translations = {
+            pt: {
+                "title-contato": "Contato - Outubro Rosa",
+                "logo": "Outubro Rosa",
+                "inicio": "Início",
+                "saiba": "Saiba Mais",
+                "prevencao": "Prevenção",
+                "contato": "Contato",
+                "contato-hero": "Centros de Atendimento",
+                "contato-sub": "Locais que realizam exames de mamografia",
+                "onde-realizar": "Onde realizar a mamografia?",
+                "onde-texto": "Confira uma lista de unidades de saúde, centros especializados e clínicas particulares que realizam o exame.",
+                "barretos-title": "🏥 Hospital do Câncer de Barretos",
+                "amor-title": "🏥 Hospital de Amor",
+                "ubs-title": "🏥 SUS – Unidade Básica de Saúde",
+                "ubs-text": "Procure a UBS mais próxima. Muitas realizam o encaminhamento para a mamografia gratuita.",
+                "ame-title": "🏥 AME – Ambulatório Médico de Especialidades",
+                "ame-text": "Atende pelo SUS com agendamento via UBS.",
+                "clinica1-title": "🌸 Clínica Mulher & Vida",
+                "clinica2-title": "🌸 Centro Diagnóstico Rosa",
+                "contato-form": "Entre em Contato",
+                "contato-texto": "Conte um pouco sobre a sua situação e entraremos em contato.",
+                "placeholder-nome": "Nome",
+                "placeholder-email": "E-mail",
+                "placeholder-celular": "Número de celular",
+                "placeholder-mensagem": "Escreva sua mensagem...",
+                "btn-enviar": "Enviar",
+                "whatsapp-text": "📱 Número do WhatsApp: +55 19 99662-8540",
+                "endereco": "Endereço:",
+                "telefone": "Telefone:",
+                "footer": "© 2025 Outubro Rosa — Pela vida, pela saúde, pelo amor."
+            },
+            en: {
+                "title-contato": "Contact - Pink October",
+                "logo": "Pink October",
+                "inicio": "Home",
+                "saiba": "Learn More",
+                "prevencao": "Prevention",
+                "contato": "Contact",
+                "contato-hero": "Service Centers",
+                "contato-sub": "Locations that perform mammography exams",
+                "onde-realizar": "Where to perform a mammogram?",
+                "onde-texto": "Check a list of health units, specialized centers, and private clinics that perform the exam.",
+                "barretos-title": "🏥 Barretos Cancer Hospital",
+                "amor-title": "🏥 Hospital de Amor",
+                "ubs-title": "🏥 SUS – Basic Health Unit",
+                "ubs-text": "Look for the nearest UBS. Many provide referral for free mammography.",
+                "ame-title": "🏥 AME – Medical Specialty Outpatient Clinic",
+                "ame-text": "Serves through SUS with scheduling via UBS.",
+                "clinica1-title": "🌸 Woman & Life Clinic",
+                "clinica2-title": "🌸 Pink Diagnostic Center",
+                "contato-form": "Contact Us",
+                "contato-texto": "Tell us a bit about your situation and we will get in touch.",
+                "placeholder-nome": "Name",
+                "placeholder-email": "E-mail",
+                "placeholder-celular": "Phone number",
+                "placeholder-mensagem": "Write your message...",
+                "btn-enviar": "Send",
+                "whatsapp-text": "📱 WhatsApp Number: +55 19 99662-8540",
+                "endereco": "Address:",
+                "telefone": "Phone:",
+                "footer": "© 2025 Pink October — For life, for health, for love."
+            },
+            es: {
+                "title-contato": "Contacto - Octubre Rosa",
+                "logo": "Octubre Rosa",
+                "inicio": "Inicio",
+                "saiba": "Saber Más",
+                "prevencao": "Prevención",
+                "contato": "Contacto",
+                "contato-hero": "Centros de Atención",
+                "contato-sub": "Lugares que realizan exámenes de mamografía",
+                "onde-realizar": "¿Dónde realizar la mamografía?",
+                "onde-texto": "Consulta una lista de unidades de salud, centros especializados y clínicas privadas que realizan el examen.",
+                "barretos-title": "🏥 Hospital de Cáncer de Barretos",
+                "amor-title": "🏥 Hospital de Amor",
+                "ubs-title": "🏥 SUS – Unidad Básica de Salud",
+                "ubs-text": "Busque la UBS más cercana. Muchas realizan el encaminamiento para la mamografía gratuita.",
+                "ame-title": "🏥 AME – Ambulatorio Médico de Especialidades",
+                "ame-text": "Atiende por SUS con cita previa vía UBS.",
+                "clinica1-title": "🌸 Clínica Mujer & Vida",
+                "clinica2-title": "🌸 Centro Diagnóstico Rosa",
+                "contato-form": "Contáctanos",
+                "contato-texto": "Cuéntanos un poco sobre tu situación y nos pondremos en contacto.",
+                "placeholder-nome": "Nombre",
+                "placeholder-email": "Correo electrónico",
+                "placeholder-celular": "Número de celular",
+                "placeholder-mensagem": "Escribe tu mensaje...",
+                "btn-enviar": "Enviar",
+                "whatsapp-text": "📱 Número de WhatsApp: +55 19 99662-8540",
+                "endereco": "Dirección:",
+                "telefone": "Teléfono:",
+                "footer": "© 2025 Octubre Rosa — Por la vida, por la salud, por el amor."
+            }
+        };
+
+        document.querySelectorAll(".language-switcher button").forEach(btn => {
+            btn.addEventListener("click", () => {
+                const lang = btn.dataset.lang;
+                document.querySelectorAll("[data-translate]").forEach(el => {
+                    const key = el.getAttribute("data-translate");
+                    el.innerText = translations[lang][key];
+                });
+                // Traduz placeholders
+                document.querySelectorAll("[data-translate-placeholder]").forEach(el => {
+                    const key = el.getAttribute("data-translate-placeholder");
+                    el.placeholder = translations[lang][key];
+                });
+                document.title = translations[lang]["title-contato"];
+            });
+        });
+    </script>
 
 </body>
 </html>
